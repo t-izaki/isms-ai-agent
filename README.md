@@ -54,8 +54,6 @@ gh repo create isms-ai-agent --public --source=. --remote=origin --push
 - リポジトリ名を変える場合は `isms-ai-agent` を置き換える。非公開にするなら `--private`。
 - `gh` を使わない場合: GitHub 上で空の `isms-ai-agent` リポジトリを作成し、`git remote add origin git@github.com:<あなたのユーザー名>/isms-ai-agent.git` のあと `git push -u origin main`。
 
-**注意:** このリポジトリではグローバルの `commit.template` と古い Git の組み合わせで `git commit` が失敗することがある。そのときは `git -c commit.template= commit ...` を使うか、ルートで `git config commit.template ""` が既に入っているか確認する。
-
 ## Deploy on Vercel
 
 1. [Vercel](https://vercel.com/new) で GitHub リポジトリを Import する。
